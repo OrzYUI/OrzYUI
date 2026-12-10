@@ -14,7 +14,11 @@
 
 <br/><br/>
 
-<!-- 3. 统计卡片（官方实例经常 503，改用公开镜像） -->
-<img alt="GitHub 统计" src="https://github-readme-stats.mrdulin.vercel.app/api?username=OrzYUI&count_private=false&show_icons=true&hide_border=true&icon_color=586069&title_color=0366d6&bg_color=00000000">
+<!-- 3. 统计卡片：由 scripts/generate-stats.mjs 自己生成，随工作流更新 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OrzYUI/OrzYUI/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OrzYUI/OrzYUI/output/stats-light.svg">
+  <img alt="GitHub 统计" src="https://raw.githubusercontent.com/OrzYUI/OrzYUI/output/stats-light.svg">
+</picture>
 
 </div>

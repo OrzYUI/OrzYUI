@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      # 先取仓库：checkout 默认会清理未跟踪文件，所以必须排在生成步骤之前
+      - name: checkout
+        uses: actions/checkout@v4
+
       # 生成贪吃蛇文件（亮色 + 暗色两套配色）
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
@@ -29,6 +33,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#30a14e
+
+      # 自己生成统计卡（不依赖任何第三方服务）
+      - name: generate stats cards
+        run: node scripts/generate-stats.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_LOGIN: ${{ github.repository_owner }}
 
       # 把生成的文件推送到 output 分支，保持 main 干净
       - name: push github-contribution-grid-snake.svg to the output branch
