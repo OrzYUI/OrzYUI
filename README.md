@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<!-- 3. 统计卡片 -->
-<img alt="GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=OrzYUI&count_private=false&show_icons=true&hide_border=true&icon_color=586069&title_color=0366d6&bg_color=00000000">
+<!-- 3. 统计卡片（官方实例经常 503，改用公开镜像） -->
+<img alt="GitHub 统计" src="https://github-readme-stats.mrdulin.vercel.app/api?username=OrzYUI&count_private=false&show_icons=true&hide_border=true&icon_color=586069&title_color=0366d6&bg_color=00000000">
 
 </div>
